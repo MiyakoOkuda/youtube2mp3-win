@@ -1,0 +1,7 @@
+*.pyc
+__pycache__/
+/.venv/
+/build/
+/dist/
+/mp3/*
+!mp3/.gitkeep
